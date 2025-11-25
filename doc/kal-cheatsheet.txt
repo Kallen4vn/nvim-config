@@ -1,0 +1,108 @@
+*kal-cheatsheet.txt*    Cheatsheet Neovim personalizzato di Kallenavm
+
+==============================================================================
+GUIDA RAPIDA NEOVIM (LazyVim + Config Personale)                  *kal-cheatsheet*
+
+==============================================================================
+
+Sommario                                    *kal-cheatsheet-sommario*
+  1. Python ................................ |kal-cheatsheet-python|
+  2. Markdown .............................. |kal-cheatsheet-markdown|
+  3. Zen Mode .............................. |kal-cheatsheet-zen|
+  4. Ricerca Fuzzy (fzf-lua) ............... |kal-cheatsheet-fzf|
+  5. File Explorer (neo-tree) .............. |kal-cheatsheet-neo|
+  6. LSP ................................... |kal-cheatsheet-lsp|
+  7. Utility LazyVim ....................... |kal-cheatsheet-utils|
+  8. Finestre e split ...................... |kal-cheatsheet-split|
+  9. Editing ............................... |kal-cheatsheet-editing|
+
+
+==============================================================================
+
+1. PYTHON                                                     *kal-cheatsheet-python*
+
+  <leader>t        Apri terminale in split
+  <leader>r        Esegui intero file Python (normal)
+  <leader>r        Esegui selezione Python (visual)
+
+==============================================================================
+
+2. MARKDOWN                                                  *kal-cheatsheet-markdown*
+
+  Liste automatiche:
+    o               Nuova voce sotto
+    O               Nuova voce sopra
+    <CR>            Continua lista
+    <Tab>           Indenta
+    <S-Tab>         De-indenta
+    <leader>rl      Ricalcola numerazione
+    <leader>lx      Toggle checkbox
+
+  Immagini inline:
+    Automatico quando il cursore è sulla riga (Kitty)
+
+==============================================================================
+
+3. ZEN MODE                                                  *kal-cheatsheet-zen*
+
+  <leader>z        Toggle ZenMode
+
+==============================================================================
+
+4. FZF-LUA (Ricerca Fuzzy)                                   *kal-cheatsheet-fzf*
+
+  <leader>ff       Cerca file
+  <leader>fg       Live grep nel progetto
+  <leader>fr       File recenti
+  <leader>fb       Buffer aperti
+  <leader>f/       Cerca parola sotto cursore
+
+==============================================================================
+
+5. FILE EXPLORER (neo-tree)                                  *kal-cheatsheet-neo*
+
+  <leader>e        Apri/chiudi file explorer
+  <leader>E        Mostra file corrente
+
+==============================================================================
+
+6. LSP (Language Server)                                     *kal-cheatsheet-lsp*
+
+  gd               Vai alla definizione
+  gD               Vai alla dichiarazione
+  K                Hover
+  gr               Riferimenti
+  <leader>rn       Rinomina simbolo
+  <leader>ca       Code action
+  [d / ]d          Diagnostici precedente / successivo
+  <leader>cd       Mostra diagnostico
+  <leader>f        Format buffer
+
+==============================================================================
+
+7. UTILITY LAZYVIM                                           *kal-cheatsheet-utils*
+
+  <leader>l        Lazy (plugin manager)
+  <leader>cm       Mason (LSP manager)
+  <leader>sk       Cerca keybindings
+  <leader>qq       Esci da Neovim
+
+==============================================================================
+
+8. FINESTRE E SPLIT                                           *kal-cheatsheet-split*
+
+  <C-w>h/j/k/l     Muoviti tra finestre
+  <leader>sv       Split verticale
+  <leader>sh       Split orizzontale
+  <C-w>q           Chiudi split
+
+==============================================================================
+
+9. EDITING                                                    *kal-cheatsheet-editing*
+
+  <leader>s        Salva file
+  > / <            Indenta selezione
+
+==============================================================================
+
+Fine del file.                                                   *kal-cheatsheet-end*
